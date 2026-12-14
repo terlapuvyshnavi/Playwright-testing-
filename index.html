@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +6,6 @@
 <meta name="theme-color" content="#080d18">
 
 <title>Playwright Automation | Python QA Testing</title>
-
 <meta name="description" content="End-to-end browser automation testing project using Python, Playwright and Pytest.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +13,6 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-
 :root {
   --bg: #080d18;
   --surface: #111a2b;
@@ -63,9 +60,7 @@ button {
   margin: auto;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+/* NAVIGATION */
 
 .navbar {
   position: sticky;
@@ -117,19 +112,6 @@ button {
   color: white !important;
 }
 
-.nav-demo {
-  padding: 9px 15px;
-  border: 1px solid rgba(34,211,238,.45);
-  border-radius: 8px;
-  background: rgba(34,211,238,.09);
-  color: var(--cyan) !important;
-  font-weight: 700;
-}
-
-.nav-demo:hover {
-  background: rgba(34,211,238,.17);
-}
-
 .menu-btn {
   display: none;
   background: var(--surface);
@@ -140,9 +122,7 @@ button {
   font-size: 20px;
 }
 
-/* =========================
-   BUTTONS
-========================= */
+/* BUTTONS */
 
 .buttons {
   display: flex;
@@ -174,15 +154,32 @@ button {
   box-shadow: 0 12px 30px rgba(37,99,235,.35);
 }
 
+/* MAIN LIVE DEMO BUTTON */
+
 .btn-demo-main {
-  padding: 15px 27px;
-  font-size: 15px;
-  min-height: 50px;
-  box-shadow: 0 10px 30px rgba(8,145,178,.32);
+  padding: 17px 32px;
+  font-size: 16px;
+  min-height: 56px;
+  font-weight: 800;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #06b6d4, #2563eb);
+  color: #ffffff;
+  border: 1px solid rgba(34, 211, 238, 0.6);
+  box-shadow:
+    0 0 20px rgba(34, 211, 238, 0.25),
+    0 10px 35px rgba(37, 99, 235, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-demo-main:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow:
+    0 0 30px rgba(34, 211, 238, 0.4),
+    0 15px 40px rgba(37, 99, 235, 0.4);
 }
 
 .demo-note {
-  margin-top: 12px;
+  margin-top: 13px;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.6;
@@ -200,9 +197,7 @@ button {
   transform: translateY(-3px);
 }
 
-/* =========================
-   HERO SECTION
-========================= */
+/* HERO SECTION */
 
 .hero {
   position: relative;
@@ -291,9 +286,7 @@ h1 {
   color: #cbd5e1;
 }
 
-/* =========================
-   TERMINAL
-========================= */
+/* TERMINAL */
 
 .terminal {
   background: #0e1625;
@@ -348,9 +341,7 @@ h1 {
   color: var(--green);
 }
 
-/* =========================
-   COMMON SECTIONS
-========================= */
+/* COMMON SECTIONS */
 
 section {
   padding: 80px 0;
@@ -383,9 +374,7 @@ h2 {
   margin: 12px auto 0;
 }
 
-/* =========================
-   PROJECT OVERVIEW
-========================= */
+/* PROJECT OVERVIEW */
 
 .overview-grid {
   display: grid;
@@ -428,9 +417,7 @@ h2 {
   color: var(--muted);
 }
 
-/* =========================
-   TECHNOLOGIES
-========================= */
+/* TECHNOLOGIES */
 
 .technologies {
   background: #0d1422;
@@ -472,9 +459,7 @@ h2 {
   font-size: 11px;
 }
 
-/* =========================
-   TESTING JOURNEY
-========================= */
+/* TESTING JOURNEY */
 
 .journey {
   max-width: 850px;
@@ -537,9 +522,7 @@ h2 {
   border-radius: 5px;
 }
 
-/* =========================
-   CODE SECTION
-========================= */
+/* CODE SECTION */
 
 .code-section {
   background: #0d1422;
@@ -620,9 +603,7 @@ pre {
   margin-top: 14px;
 }
 
-/* =========================
-   CTA
-========================= */
+/* CTA */
 
 .cta {
   text-align: center;
@@ -642,9 +623,7 @@ pre {
   margin-bottom: 25px;
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
   border-top: 1px solid var(--border);
@@ -658,9 +637,7 @@ footer span {
   color: var(--cyan);
 }
 
-/* =========================
-   ANIMATIONS
-========================= */
+/* ANIMATIONS */
 
 .reveal {
   opacity: 0;
@@ -673,12 +650,9 @@ footer span {
   transform: translateY(0);
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* RESPONSIVE */
 
 @media(max-width:850px) {
-
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 45px;
@@ -694,7 +668,6 @@ footer span {
 }
 
 @media(max-width:650px) {
-
   .nav-content {
     min-height: 65px;
   }
@@ -764,7 +737,6 @@ footer span {
 }
 
 @media(prefers-reduced-motion:reduce) {
-
   *,*::before,*::after {
     scroll-behavior: auto !important;
     transition: none !important;
@@ -776,7 +748,6 @@ footer span {
     transform: none;
   }
 }
-
 </style>
 </head>
 
@@ -799,7 +770,6 @@ footer span {
     </button>
 
     <nav class="nav-links" id="navLinks">
-
       <a href="#home">Home</a>
       <a href="#overview">Overview</a>
       <a href="#technologies">Tech Stack</a>
@@ -812,7 +782,6 @@ footer span {
          class="nav-github">
          GitHub ↗
       </a>
-
     </nav>
 
   </div>
@@ -823,7 +792,6 @@ footer span {
 <!-- HERO SECTION -->
 
 <section class="hero" id="home">
-
   <div class="container hero-grid">
 
     <div>
@@ -839,63 +807,51 @@ footer span {
       </h1>
 
       <p class="hero-description">
-
         An end-to-end web application testing project built
         using Python, Playwright and Pytest.
 
         This project automates an e-commerce user journey,
         from account registration and product search
         to shopping cart and checkout navigation.
-
       </p>
 
-      <div class="buttons hero-actions">
+      <!-- MAIN LIVE DEMO BUTTON -->
 
-        <!-- MAIN LIVE DEMO BUTTON -->
+      <div class="buttons hero-actions">
 
         <a href="https://automationexercise.com/"
            target="_blank"
            rel="noopener noreferrer"
            class="btn btn-primary btn-demo-main"
            aria-label="Open the live Automation Exercise demo website">
-
-           Explore Live Demo ↗
-
+           🌐 OPEN LIVE DEMO WEBSITE ↗
         </a>
-
-        <!-- REPOSITORY BUTTON -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-"
            target="_blank"
            rel="noopener noreferrer"
            class="btn btn-outline">
-
            View Source Code ↗
-
         </a>
-
-        <!-- PYTHON FILE BUTTON -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-/blob/main/test_login.py"
            target="_blank"
            rel="noopener noreferrer"
            class="btn btn-outline">
-
            View Python Test ↗
-
         </a>
 
       </div>
 
-      <p class="demo-note">Live demo opens the e-commerce website used by the Playwright automation tests.</p>
+      <p class="demo-note">
+        Explore the live e-commerce website tested by this Playwright automation project.
+      </p>
 
       <div class="tech-tags">
-
         <span class="tag">Python</span>
         <span class="tag">Playwright</span>
         <span class="tag">Pytest</span>
         <span class="tag">End-to-End Testing</span>
-
       </div>
 
     </div>
@@ -905,13 +861,10 @@ footer span {
     <div class="terminal">
 
       <div class="terminal-header">
-
         <span class="terminal-dot"></span>
         <span class="terminal-dot"></span>
         <span class="terminal-dot"></span>
-
         <span class="terminal-title">test_login.py</span>
-
       </div>
 
       <div class="terminal-body">
@@ -938,21 +891,15 @@ footer span {
           (page: Page):
         </div>
 
-        <div>
-          &nbsp;&nbsp;page.goto(
-        </div>
+        <div>&nbsp;&nbsp;page.goto(</div>
 
         <div>
           &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"https://automationexercise.com"</span>)
         </div>
 
-        <div>
-          &nbsp;&nbsp;page.wait_for_timeout(2000)
-        </div>
+        <div>&nbsp;&nbsp;page.wait_for_timeout(2000)</div>
 
-        <div>
-          &nbsp;&nbsp;page.get_by_role(
-        </div>
+        <div>&nbsp;&nbsp;page.get_by_role(</div>
 
         <div>
           &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"link"</span>,
@@ -962,9 +909,7 @@ footer span {
           &nbsp;&nbsp;&nbsp;&nbsp;name=<span class="code-green">"Signup / Login"</span>
         </div>
 
-        <div>
-          &nbsp;&nbsp;).click()
-        </div>
+        <div>&nbsp;&nbsp;).click()</div>
 
         <br>
 
@@ -980,201 +925,121 @@ footer span {
         </div>
 
       </div>
-
     </div>
 
   </div>
-
 </section>
 
 <!-- OVERVIEW -->
 
 <section id="overview">
-
   <div class="container">
 
     <div class="section-heading reveal">
-
       <div class="section-label">PROJECT OVERVIEW</div>
-
       <h2>Inside The Project</h2>
-
       <p class="section-description">
         An automated e-commerce testing workflow
         using Python and modern browser automation.
       </p>
-
     </div>
 
     <div class="overview-grid">
 
       <article class="info-card reveal">
-
         <div class="card-icon">🌐</div>
-
         <h3>Website Navigation</h3>
-
-        <p>
-          Opens Automation Exercise and navigates
-          through different website sections.
-        </p>
-
+        <p>Opens Automation Exercise and navigates through different website sections.</p>
       </article>
 
       <article class="info-card reveal">
-
         <div class="card-icon">🔐</div>
-
         <h3>Account Registration</h3>
-
-        <p>
-          Automates signup, enters account details
-          and verifies the logged-in state.
-        </p>
-
+        <p>Automates signup, enters account details and verifies the logged-in state.</p>
       </article>
 
       <article class="info-card reveal">
-
         <div class="card-icon">🔎</div>
-
         <h3>Product Search</h3>
-
-        <p>
-          Searches for the product Blue Top
-          and verifies the search results.
-        </p>
-
+        <p>Searches for the product Blue Top and verifies the search results.</p>
       </article>
 
       <article class="info-card reveal">
-
         <div class="card-icon">🛒</div>
-
         <h3>Shopping Cart</h3>
-
-        <p>
-          Adds the selected product to the cart
-          and verifies the shopping cart page.
-        </p>
-
+        <p>Adds the selected product to the cart and verifies the shopping cart page.</p>
       </article>
 
       <article class="info-card reveal">
-
         <div class="card-icon">💳</div>
-
         <h3>Checkout Navigation</h3>
-
-        <p>
-          Verifies the checkout button and
-          navigates to the checkout flow.
-        </p>
-
+        <p>Verifies the checkout button and navigates to the checkout flow.</p>
       </article>
 
       <article class="info-card reveal">
-
         <div class="card-icon">🧪</div>
-
         <h3>Test Assertions</h3>
-
-        <p>
-          Uses Playwright assertions to verify
-          expected elements and application states.
-        </p>
-
+        <p>Uses Playwright assertions to verify expected elements and application states.</p>
       </article>
 
     </div>
-
   </div>
-
 </section>
 
 <!-- TECHNOLOGIES -->
 
 <section class="technologies" id="technologies">
-
   <div class="container">
 
     <div class="section-heading reveal">
-
       <div class="section-label">TECH STACK</div>
-
       <h2>Technologies Used</h2>
-
       <p class="section-description">
         Technologies and tools used in this project.
       </p>
-
     </div>
 
     <div class="tech-grid">
 
       <div class="tech-card reveal">
-
         <div class="tech-icon">🐍</div>
-
         <h3>Python</h3>
-
         <p>Programming Language</p>
-
       </div>
 
       <div class="tech-card reveal">
-
         <div class="tech-icon">🎭</div>
-
         <h3>Playwright</h3>
-
         <p>Browser Automation</p>
-
       </div>
 
       <div class="tech-card reveal">
-
         <div class="tech-icon">🧪</div>
-
         <h3>Pytest</h3>
-
         <p>Testing Framework</p>
-
       </div>
 
       <div class="tech-card reveal">
-
         <div class="tech-icon">🐙</div>
-
         <h3>GitHub</h3>
-
         <p>Version Control</p>
-
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-<!-- ACTUAL TEST JOURNEY -->
+<!-- TEST JOURNEY -->
 
 <section id="journey">
-
   <div class="container">
 
     <div class="section-heading reveal">
-
       <div class="section-label">AUTOMATION FLOW</div>
-
       <h2>20-Step Testing Journey</h2>
-
       <p class="section-description">
-        The testing activities represented in
-        your actual test_login.py automation script.
+        The testing activities represented in your actual test_login.py automation script.
       </p>
-
     </div>
 
     <div class="journey">
@@ -1360,40 +1225,27 @@ footer span {
       </div>
 
     </div>
-
   </div>
-
 </section>
 
 <!-- CODE AND EXECUTION -->
 
 <section class="code-section" id="execution">
-
   <div class="container">
 
     <div class="section-heading reveal">
-
       <div class="section-label">RUN THE PROJECT</div>
-
       <h2>Execute Automation Tests</h2>
-
       <p class="section-description">
-        Clone the repository, install dependencies
-        and execute your Python Playwright script.
+        Clone the repository, install dependencies and execute your Python Playwright script.
       </p>
-
     </div>
 
     <div class="code-window reveal">
 
       <div class="code-window-header">
-
         <span>Terminal / Command Prompt</span>
-
-        <button class="copy-btn" id="copyBtn">
-          Copy Commands
-        </button>
-
+        <button class="copy-btn" id="copyBtn">Copy Commands</button>
       </div>
 
       <pre id="installCode"># Clone the GitHub repository
@@ -1421,50 +1273,37 @@ pytest -s test_login.py
 pytest test_login.py --html=report.html --self-contained-html</pre>
 
       <div style="padding:0 20px 20px">
-
         <span style="font-size:11px;color:var(--muted)">
           Commands based on the repository README.
         </span>
-
       </div>
 
     </div>
 
     <div class="run-box reveal">
-
       <h3>Project Requirements</h3>
-
       <div class="command">Python 3.9 or later</div>
-
       <div class="command">Playwright</div>
-
       <div class="command">Pytest</div>
-
       <div class="command">pytest-html</div>
 
       <p>
-        Install the dependencies from requirements.txt
-        before running the test script. The test interacts
-        with the public Automation Exercise website.
+        Install the dependencies from requirements.txt before running the test script.
+        The test interacts with the public Automation Exercise website.
       </p>
-
     </div>
 
   </div>
-
 </section>
 
 <!-- FINAL SECTION -->
 
 <section>
-
   <div class="container">
 
     <div class="cta reveal">
 
-      <div class="section-label">
-        EXPLORE THE PROJECT
-      </div>
+      <div class="section-label">EXPLORE THE PROJECT</div>
 
       <h2>Explore the Source Code</h2>
 
@@ -1476,34 +1315,23 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
 
       <div class="buttons" style="justify-content:center">
 
-        <!-- CORRECT REPOSITORY -->
-
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-"
            target="_blank"
            rel="noopener noreferrer"
            class="btn btn-primary">
-
           Explore GitHub Repository ↗
-
         </a>
-
-        <!-- DIRECT PYTHON FILE -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-/blob/main/test_login.py"
            target="_blank"
            rel="noopener noreferrer"
            class="btn btn-outline">
-
           Open test_login.py ↗
-
         </a>
 
       </div>
-
     </div>
-
   </div>
-
 </section>
 
 </main>
@@ -1511,7 +1339,6 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
 <!-- FOOTER -->
 
 <footer>
-
   <div class="container">
 
     <p>
@@ -1532,16 +1359,13 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
     </p>
 
   </div>
-
 </footer>
 
 <!-- JAVASCRIPT -->
 
 <script>
 
-// ========================
 // MOBILE NAVIGATION
-// ========================
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
@@ -1554,25 +1378,17 @@ if (menuBtn && navLinks) {
   });
 }
 
-// Close menu after navigation
+// CLOSE MENU AFTER NAVIGATION
 
 document.querySelectorAll(".nav-links a").forEach(link => {
-
   link.addEventListener("click", () => {
-
     navLinks.classList.remove("active");
-
     menuBtn.setAttribute("aria-expanded", "false");
-
     menuBtn.textContent = "☰";
-
   });
-
 });
 
-// ========================
 // COPY INSTALL COMMANDS
-// ========================
 
 const copyBtn = document.getElementById("copyBtn");
 const installCode = document.getElementById("installCode");
@@ -1582,30 +1398,44 @@ if (copyBtn && installCode) {
     try {
       await navigator.clipboard.writeText(installCode.innerText);
       copyBtn.textContent = "Copied ✓";
-      setTimeout(() => { copyBtn.textContent = "Copy Commands"; }, 2000);
+
+      setTimeout(() => {
+        copyBtn.textContent = "Copy Commands";
+      }, 2000);
+
     } catch (error) {
       copyBtn.textContent = "Copy unavailable";
     }
   });
 }
 
-// ========================
 // SCROLL ANIMATIONS
-// ========================
 
 if ("IntersectionObserver" in window) {
+
   const observer = new IntersectionObserver((entries) => {
+
     entries.forEach(entry => {
+
       if (entry.isIntersecting) {
         entry.target.classList.add("visible");
         observer.unobserve(entry.target);
       }
+
     });
+
   }, { threshold: 0.12 });
 
-  document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+  document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+  });
+
 } else {
-  document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    element.classList.add("visible");
+  });
+
 }
 
 </script>
