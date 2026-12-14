@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -62,7 +63,9 @@ button {
   margin: auto;
 }
 
-/* NAVIGATION */
+/* =========================
+   NAVIGATION
+========================= */
 
 .navbar {
   position: sticky;
@@ -114,6 +117,19 @@ button {
   color: white !important;
 }
 
+.nav-demo {
+  padding: 9px 15px;
+  border: 1px solid rgba(34,211,238,.45);
+  border-radius: 8px;
+  background: rgba(34,211,238,.09);
+  color: var(--cyan) !important;
+  font-weight: 700;
+}
+
+.nav-demo:hover {
+  background: rgba(34,211,238,.17);
+}
+
 .menu-btn {
   display: none;
   background: var(--surface);
@@ -124,7 +140,9 @@ button {
   font-size: 20px;
 }
 
-/* BUTTONS */
+/* =========================
+   BUTTONS
+========================= */
 
 .buttons {
   display: flex;
@@ -156,6 +174,20 @@ button {
   box-shadow: 0 12px 30px rgba(37,99,235,.35);
 }
 
+.btn-demo-main {
+  padding: 15px 27px;
+  font-size: 15px;
+  min-height: 50px;
+  box-shadow: 0 10px 30px rgba(8,145,178,.32);
+}
+
+.demo-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
 .btn-outline {
   background: transparent;
   border: 1px solid var(--border);
@@ -168,7 +200,9 @@ button {
   transform: translateY(-3px);
 }
 
-/* HERO SECTION */
+/* =========================
+   HERO SECTION
+========================= */
 
 .hero {
   position: relative;
@@ -257,7 +291,9 @@ h1 {
   color: #cbd5e1;
 }
 
-/* TERMINAL */
+/* =========================
+   TERMINAL
+========================= */
 
 .terminal {
   background: #0e1625;
@@ -312,7 +348,9 @@ h1 {
   color: var(--green);
 }
 
-/* COMMON SECTIONS */
+/* =========================
+   COMMON SECTIONS
+========================= */
 
 section {
   padding: 80px 0;
@@ -345,7 +383,9 @@ h2 {
   margin: 12px auto 0;
 }
 
-/* PROJECT OVERVIEW */
+/* =========================
+   PROJECT OVERVIEW
+========================= */
 
 .overview-grid {
   display: grid;
@@ -388,7 +428,9 @@ h2 {
   color: var(--muted);
 }
 
-/* TECHNOLOGIES */
+/* =========================
+   TECHNOLOGIES
+========================= */
 
 .technologies {
   background: #0d1422;
@@ -430,7 +472,9 @@ h2 {
   font-size: 11px;
 }
 
-/* TESTING JOURNEY */
+/* =========================
+   TESTING JOURNEY
+========================= */
 
 .journey {
   max-width: 850px;
@@ -493,7 +537,9 @@ h2 {
   border-radius: 5px;
 }
 
-/* CODE SECTION */
+/* =========================
+   CODE SECTION
+========================= */
 
 .code-section {
   background: #0d1422;
@@ -574,7 +620,9 @@ pre {
   margin-top: 14px;
 }
 
-/* CTA */
+/* =========================
+   CTA
+========================= */
 
 .cta {
   text-align: center;
@@ -594,7 +642,9 @@ pre {
   margin-bottom: 25px;
 }
 
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
 
 footer {
   border-top: 1px solid var(--border);
@@ -608,7 +658,9 @@ footer span {
   color: var(--cyan);
 }
 
-/* ANIMATIONS */
+/* =========================
+   ANIMATIONS
+========================= */
 
 .reveal {
   opacity: 0;
@@ -621,7 +673,9 @@ footer span {
   transform: translateY(0);
 }
 
-/* RESPONSIVE */
+/* =========================
+   RESPONSIVE
+========================= */
 
 @media(max-width:850px) {
 
@@ -795,14 +849,26 @@ footer span {
 
       </p>
 
-      <div class="buttons">
+      <div class="buttons hero-actions">
+
+        <!-- MAIN LIVE DEMO BUTTON -->
+
+        <a href="https://automationexercise.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary btn-demo-main"
+           aria-label="Open the live Automation Exercise demo website">
+
+           Explore Live Demo ↗
+
+        </a>
 
         <!-- REPOSITORY BUTTON -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-"
            target="_blank"
            rel="noopener noreferrer"
-           class="btn btn-primary">
+           class="btn btn-outline">
 
            View Source Code ↗
 
@@ -820,6 +886,8 @@ footer span {
         </a>
 
       </div>
+
+      <p class="demo-note">Live demo opens the e-commerce website used by the Playwright automation tests.</p>
 
       <div class="tech-tags">
 
@@ -1089,6 +1157,7 @@ footer span {
   </div>
 
 </section>
+
 <!-- ACTUAL TEST JOURNEY -->
 
 <section id="journey">
@@ -1384,6 +1453,7 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
   </div>
 
 </section>
+
 <!-- FINAL SECTION -->
 
 <section>
@@ -1406,7 +1476,7 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
 
       <div class="buttons" style="justify-content:center">
 
-        <!-- GITHUB REPOSITORY -->
+        <!-- CORRECT REPOSITORY -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-"
            target="_blank"
@@ -1417,7 +1487,7 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
 
         </a>
 
-        <!-- PYTHON TEST FILE -->
+        <!-- DIRECT PYTHON FILE -->
 
         <a href="https://github.com/terlapuvyshnavi/Playwright-testing-/blob/main/test_login.py"
            target="_blank"
@@ -1425,18 +1495,6 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
            class="btn btn-outline">
 
           Open test_login.py ↗
-
-        </a>
-
-        <!-- FIXED LIVE DEMO BUTTON -->
-
-        <a href="https://automationexercise.com/"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn btn-outline"
-           aria-label="Open Automation Exercise demo website">
-
-          Open Demo Website ↗
 
         </a>
 
@@ -1465,16 +1523,12 @@ pytest test_login.py --html=report.html --self-contained-html</pre>
     </p>
 
     <p style="margin-top:6px">
-
       <a href="https://github.com/terlapuvyshnavi/Playwright-testing-"
          target="_blank"
          rel="noopener noreferrer"
          style="color:var(--cyan)">
-
         GitHub Repository ↗
-
       </a>
-
     </p>
 
   </div>
@@ -1493,17 +1547,11 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 if (menuBtn && navLinks) {
-
   menuBtn.addEventListener("click", () => {
-
     const isOpen = navLinks.classList.toggle("active");
-
     menuBtn.setAttribute("aria-expanded", String(isOpen));
-
     menuBtn.textContent = isOpen ? "✕" : "☰";
-
   });
-
 }
 
 // Close menu after navigation
@@ -1530,29 +1578,15 @@ const copyBtn = document.getElementById("copyBtn");
 const installCode = document.getElementById("installCode");
 
 if (copyBtn && installCode) {
-
   copyBtn.addEventListener("click", async () => {
-
     try {
-
       await navigator.clipboard.writeText(installCode.innerText);
-
       copyBtn.textContent = "Copied ✓";
-
-      setTimeout(() => {
-
-        copyBtn.textContent = "Copy Commands";
-
-      }, 2000);
-
+      setTimeout(() => { copyBtn.textContent = "Copy Commands"; }, 2000);
     } catch (error) {
-
       copyBtn.textContent = "Copy unavailable";
-
     }
-
   });
-
 }
 
 // ========================
@@ -1560,39 +1594,18 @@ if (copyBtn && installCode) {
 // ========================
 
 if ("IntersectionObserver" in window) {
-
   const observer = new IntersectionObserver((entries) => {
-
     entries.forEach(entry => {
-
       if (entry.isIntersecting) {
-
         entry.target.classList.add("visible");
-
         observer.unobserve(entry.target);
-
       }
-
     });
+  }, { threshold: 0.12 });
 
-  }, {
-    threshold: 0.12
-  });
-
-  document.querySelectorAll(".reveal").forEach(element => {
-
-    observer.observe(element);
-
-  });
-
+  document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
 } else {
-
-  document.querySelectorAll(".reveal").forEach(element => {
-
-    element.classList.add("visible");
-
-  });
-
+  document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
 }
 
 </script>
